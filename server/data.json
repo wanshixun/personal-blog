@@ -1,0 +1,85 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2a$10$OTeR3MqVstZdMhS8nVuzLebqpOp42uDEq4E2.LuAizFTtsaE0LquS",
+      "created_at": "2026-07-11T05:32:00.925Z"
+    }
+  ],
+  "profiles": [
+    {
+      "id": 2,
+      "name": "万理坤",
+      "title": "应届毕业生",
+      "avatar": "",
+      "bio": "应届毕业生",
+      "email": "wanshixun66@163.com",
+      "phone": "17786557530",
+      "location": "湖北省武汉市江岸区",
+      "github": "http://127.0.0.1:5173/admin/profiles",
+      "linkedin": "",
+      "website": "http://127.0.0.1:5173/admin/profiles",
+      "sort_order": 0,
+      "created_at": "2026-07-11T05:52:15.310Z",
+      "updated_at": "2026-07-11T05:57:09.821Z"
+    }
+  ],
+  "experiences": [
+    {
+      "id": 4,
+      "company": "湖北理工学院",
+      "position": "软件工程",
+      "start_date": "2021",
+      "end_date": "2026",
+      "description": "本科毕业生，java，Javaspring boot，node，sql数据库，c，虚拟机linux环境下使用QT编写c文件测试*（车企测试），cursor使用者",
+      "sort_order": 0,
+      "created_at": "2026-07-11T05:55:37.945Z",
+      "updated_at": "2026-07-11T05:55:37.945Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "个人博客系统",
+      "description": "一个现代化的个人博客网站，支持内容管理与后台管理功能。",
+      "tech_stack": "React, Node.js, SQLite",
+      "image_url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400",
+      "demo_url": "#",
+      "github_url": "https://github.com",
+      "sort_order": 0,
+      "created_at": "2026-07-11T05:32:00.925Z",
+      "updated_at": "2026-07-11T05:32:00.925Z"
+    },
+    {
+      "id": 2,
+      "title": "任务管理应用",
+      "description": "团队协作任务管理工具，支持看板视图、任务分配与进度追踪。",
+      "tech_stack": "Vue 3, TypeScript, Firebase",
+      "image_url": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=400",
+      "demo_url": "#",
+      "github_url": "https://github.com",
+      "sort_order": 1,
+      "created_at": "2026-07-11T05:32:00.925Z",
+      "updated_at": "2026-07-11T05:32:00.925Z"
+    },
+    {
+      "id": 3,
+      "title": "天气预报小程序",
+      "description": "实时天气预报应用，支持多城市切换与一周天气趋势展示。",
+      "tech_stack": "微信小程序, 云开发",
+      "image_url": "https://images.unsplash.com/photo-1592210454359-9043f067919b?w=400",
+      "demo_url": "#",
+      "github_url": "https://github.com",
+      "sort_order": 2,
+      "created_at": "2026-07-11T05:32:00.925Z",
+      "updated_at": "2026-07-11T05:32:00.925Z"
+    }
+  ],
+  "_counters": {
+    "users": 1,
+    "profiles": 2,
+    "experiences": 4,
+    "projects": 3
+  }
+}
